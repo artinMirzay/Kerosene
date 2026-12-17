@@ -12,14 +12,17 @@
   <a href="https://www.youtube.com/watch?v=_8GTZNQ_laI"><b>▶ Watch the Kerosene 0.9.0 showcase</b></a>
 </p>
 
-A story-mode menu for **GTA VI** (Xbox Series build **1.0.2.1**) running under **VIctory**, **foxhound**, **darner**,
-**larp** (CNF, and its forks: GIMZZY's build, larp-amd, larp-more-better, Nerr, MiniXS, LarpCity, bandaid), **Ocean Drive**, **Vodka**, **vodka-rdna** or **SHADDER**,
-built on the **ViceHook** SDK. Offline only.
+<p align="center">A free, open-source story-mode menu for <b>GTA VI</b>, built on the <b>ViceHook</b> SDK.</p>
 
-**[Download the latest release](https://kerosene.gg/download/)** · [kerosene.gg](https://kerosene.gg) · **Source:** [GitHub](https://github.com/ACDevkit/Kerosene) (mirror: [git.kerosene.gg/ACDevKit/Kerosene](https://git.kerosene.gg/ACDevKit/Kerosene))
+<p align="center">
+  <b><a href="https://kerosene.gg/download/">Download the latest release</a></b> · <a href="https://kerosene.gg">kerosene.gg</a> · <b>Source:</b> <a href="https://github.com/ACDevkit/Kerosene">GitHub</a> (mirror: <a href="https://git.kerosene.gg/ACDevKit/Kerosene">git.kerosene.gg/ACDevKit/Kerosene</a>)
+</p>
 
-**Community:** [Discord](https://discord.gg/sDN7XhsYy7) · [Fluxer](https://fluxer.gg/FzUNNmdM) · [YouTube](https://www.youtube.com/@GetKerosene) · [X](https://x.com/KEROSENEGG)
+<p align="center">
+  <b>Community:</b> <a href="https://discord.gg/sDN7XhsYy7">Discord</a> · <a href="https://fluxer.gg/FzUNNmdM">Fluxer</a> · <a href="https://www.youtube.com/@GetKerosene">YouTube</a> · <a href="https://x.com/KEROSENEGG">X</a>
+</p>
 
+Which download: Kerosene runs on GTA VI 1.0.2.1, the Xbox Series build. Find your emulator below.
 | Your build | You download |
 |---|---|
 | **VIctory**, **foxhound**, **Ocean Drive**, **darner** | [`Kerosene-<version>-victory-darner.zip`](https://kerosene.gg/download/victory-darner) |
@@ -119,7 +122,7 @@ folder.
   clothing piece, vehicle part, weapon, preset or inventory item by its hash or name (Ctrl+V pastes); Item Spawner: 1,627
   items (every STAKS card, treasure, magazine, book, membership, valuable and story item) into your inventory, Missing Only
 - **Teleport:** waypoint, undo, saved spots, 1,414 named places, coordinates; always lands on the ground
-- **World:** time and every weather type, falling snow (EXP), Fix Game Weather (the game's stuck weather on 1.0.2.1), Clear Area, Reveal Map, traffic and ped density, riots, gravity
+- **World:** time and every weather type, falling snow (EXP), Fix Game Weather (the game's stuck weather on 1.0.2.1), No Restricted Areas (EXP: weapons, shooting anyone, throwing, car theft and sprinting where the game won't let you), Clear Area, Reveal Map, traffic and ped density, riots, gravity
 - **Director tools:** freecam, Ghost Observer, Clean Recording Mode, slow motion, speedometer, ESP and minimap blips,
   1,424 animations, NPC Inspector
 - **Spooner:** place, drag, rotate, freeze and attach objects, vehicles and peds from a free camera (Spooner Mode has
