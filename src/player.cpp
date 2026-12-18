@@ -6,7 +6,7 @@
 //
 // No Ragdoll (0.10.0): held every frame, every ragdoll cause blocked, and the high-fall recovery, by lemonteaau
 // (github.com/lemonteaau, pull request #16). No Vehicle Ejection (0.12.1): TRYINGTHINGSYO (pull request #161), first
-// proposed by menger288 (pull request #107).
+// proposed by menger288 (pull request #107). Sprint Indoors: Daniel210191 (github.com/Daniel210191, pull request #296).
 #include "kerosene.h"
 #include <cstring>
 #include <cmath>
